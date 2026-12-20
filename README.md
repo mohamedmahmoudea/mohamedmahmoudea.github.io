@@ -1,6 +1,6 @@
-# eng-mohamed-elsayedahmed.github.io
+# mohamedmahmoudea.github.io
 
-The front door for https://eng-mohamed-elsayedahmed.github.io/ — a single page
+The front door for https://mohamedmahmoudea.github.io/ — a single page
 that routes visitors to the portfolio, the CV, and the ways to get in touch.
 
 Because this repository is named after the account, GitHub serves it at the
